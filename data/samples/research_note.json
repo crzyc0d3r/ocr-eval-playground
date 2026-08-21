@@ -1,0 +1,6 @@
+{
+  "name": "research-note",
+  "image_path": null,
+  "ground_truth": "On the Convergence of Iterative Solvers\n\nAbstract. We study the convergence rate of a preconditioned gradient method on ill-conditioned systems. Let A be symmetric positive definite with condition number k. The error after t steps obeys e_t <= 2 * ((sqrt(k)-1)/(sqrt(k)+1))^t * e_0. We show that a diagonal preconditioner reduces k by up to one order of magnitude on the benchmark matrices, cutting the iteration count roughly in half.",
+  "source_text": "On the Convergence of Iterative Solvers\n\nAbstract. We study the convergence rate of a preconditioned gradient method on ill-conditioned systems. Let A be symmetric positive definite with condition number k. The error after t steps obeys e_t <= 2 * ((sqrt(k)-1)/(sqrt(k)+1))^t * e_0. We show that a diagonal preconditioner reduces k by up to one order of magnitude on the benchmark matrices, cutting the iteration count roughly in half."
+}

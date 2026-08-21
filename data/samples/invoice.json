@@ -1,0 +1,6 @@
+{
+  "name": "acme-invoice",
+  "image_path": null,
+  "ground_truth": "ACME Supplies Ltd.\nInvoice #INV-2043\nDate: 2026-01-05\n\nBill To: Riverbend Robotics\n123 Foundry Road, Sheffield\n\nItem                Qty   Unit Price   Amount\nServo motor A19       4      42.50      170.00\nControl board X2      2     115.00      230.00\nCable harness 3m     10       6.75       67.50\n\nSubtotal: 467.50\nVAT (20%): 93.50\nTotal Due: 561.00 GBP\n\nPayment terms: net 30 days.",
+  "source_text": "ACME Supplies Ltd.\nInvoice #INV-2043\nDate: 2026-01-05\n\nBill To: Riverbend Robotics\n123 Foundry Road, Sheffield\n\nItem                Qty   Unit Price   Amount\nServo motor A19       4      42.50      170.00\nControl board X2      2     115.00      230.00\nCable harness 3m     10       6.75       67.50\n\nSubtotal: 467.50\nVAT (20%): 93.50\nTotal Due: 561.00 GBP\n\nPayment terms: net 30 days."
+}

@@ -1,0 +1,19 @@
+# --- Optional heavy engines + LLM judge (multi-GB; install only what you need)
+# Each adapter is import-guarded, so install just the engines you want to test.
+
+# Datalab Chandra  https://github.com/datalab-to/chandra
+chandra-ocr            # add [hf] extra for local HuggingFace inference
+
+# DeepSeek-OCR                          https://github.com/deepseek-ai/DeepSeek-OCR
+# Qwen3-VL                              https://github.com/QwenLM/Qwen3-VL
+# dots.ocr                              https://github.com/rednote-hilab/dots.ocr
+transformers>=4.57
+torch
+accelerate
+qwen-vl-utils
+
+# Granite Docling                       https://huggingface.co/ibm-granite/granite-docling-258M
+docling
+
+# LLM-as-a-judge (G-Eval)               https://github.com/confident-ai/deepeval
+deepeval

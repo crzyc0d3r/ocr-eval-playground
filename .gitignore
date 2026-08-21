@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+
+# Environments / secrets
+.env
+.venv/
+venv/
+env/
+
+# Data artifacts & generated files
+data/uploads/
+outputs/
+results/
+*.log
+*.png
+*.jpg
+*.jpeg
+*.pdf
+!assets/**
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

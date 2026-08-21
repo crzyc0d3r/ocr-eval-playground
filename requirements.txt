@@ -1,0 +1,10 @@
+# --- Core (light) dependencies ---------------------------------------------
+# The evaluation engine + metrics + CLI run on the Python standard library
+# alone. These packages are only needed for the Streamlit UI and tests.
+streamlit>=1.36
+pandas>=2.0
+Pillow>=10.0          # image loading in the UI and real engines
+pytest>=8.0           # test suite
+
+# Heavy OCR engines and the LLM-as-a-judge metric are OPTIONAL and installed
+# separately - see requirements-engines.txt and the README.
