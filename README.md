@@ -1,10 +1,8 @@
-# Open-Source OCR Playground
+# Open-source OCR evaluation
 
-A **100% local** app for comparing open-source OCR models side by side. Upload a
-document (or use a bundled sample), add the ground-truth transcription, run every
-engine, and get a scored leaderboard combining **deterministic text metrics**
-(CER / WER / similarity) with an optional **LLM-as-a-judge** correctness score
-(DeepEval's [G-Eval](https://github.com/confident-ai/deepeval)).
+Compare OCR engines on the same document and reference transcription. The local app ranks results by character error rate, word error rate and text similarity. You can also enable an LLM judge with DeepEval’s [G-Eval](https://github.com/confident-ai/deepeval).
+
+[Run the project](#quickstart-offline) · [Code map](#code-map)
 
 The engines compared are all open-source, self-hostable OCR / document-VLM models:
 
@@ -74,24 +72,7 @@ ocr-eval-playground/
 
 ## Architecture / data flow
 
-```mermaid
-flowchart TD
-    A[Document<br/>image_path + ground_truth] --> B{Engine registry<br/>ocreval.engines}
-    B -->|real deps installed| C[Real engines<br/>Chandra / DeepSeek-OCR /<br/>Qwen3-VL / dots.ocr / Granite Docling]
-    B -->|offline fallback| D[Mock engines<br/>accurate / balanced / fast tiers]
-    C --> E[RawOutput<br/>text + latency + ok/error]
-    D --> E
-    E --> F[Text metrics<br/>CER · WER · similarity · Jaccard]
-    E --> G{Judge}
-    G -->|deepeval + OPENAI_API_KEY| H[G-Eval<br/>LLM-as-a-judge]
-    G -->|offline / forced| I[MockJudge<br/>deterministic]
-    F --> J[EngineScore]
-    H --> J
-    I --> J
-    J --> K[Composite score<br/>0.6·G-Eval + 0.3·sim + 0.1·jaccard]
-    K --> L[Ranked leaderboard]
-    L --> M[Streamlit UI / CLI table]
-```
+![Open-source OCR evaluation workflow from Document to Streamlit UI / CLI table](docs/architecture.svg)
 
 Per engine, the evaluator: (1) runs the engine and captures text + latency +
 errors; (2) computes deterministic text metrics against the ground truth; (3)
