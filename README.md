@@ -179,7 +179,7 @@ scored, not fatal).
 * **Jaccard** — token-set overlap, an order-insensitive recall proxy.
 * **G-Eval** — LLM-as-a-judge correctness score in `[0, 1]`; offline stand-in
   blends similarity and token overlap.
-* **Composite** — `0.6·G-Eval + 0.3·similarity + 0.1·jaccard`, used to rank.
+* **Composite** — $`0.6G+0.3S+0.1J`$ ranks engines by G-Eval $`G`$, similarity $`S`$ and Jaccard $`J`$.
 
 Weights live in `ocreval/config.py` (`COMPOSITE_WEIGHTS`) — tune them for your
 document mix.
